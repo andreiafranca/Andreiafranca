@@ -1,6 +1,6 @@
 # 👩🏻‍🎓 Olá, sou a Andreia! 👋🏻
 
-Sou estudante apaixonada pelo cruzamento entre a criatividade e a tecnologia. Estou no início da minha jornada, construindo minha base e explorando como a lógica e a arte podem andar juntas.
+Sou uma estudante apaixonada pelo cruzamento entre a criatividade e a tecnologia. Estou no início da minha jornada, construindo minha base e explorando como a lógica e a arte podem andar juntas.
 
 ### 🧠 O que estou estudando agora:
 * **Inteligência Artificial:** Busco entender como as máquinas aprendem e como a IA generativa está revolucionando a arte e o design.
